@@ -60,3 +60,7 @@ La búsqueda sin resultados devuelve una lista vacía, no un error:
 ### 4. Orden de las películas
 
 `films/` las entrega con `episode_id` 4, 5, 6, 1, 2, 3. El Repository las ordena y la app las muestra 1, 2, 3, 4, 5, 6.
+
+## Video
+
+[Recorrido de la app](video/video_holocron.mp4): Home, personajes, búsqueda, "Cargar más", detalle, películas, modo avión y "Reintentar".
