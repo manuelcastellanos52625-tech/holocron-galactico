@@ -4,6 +4,28 @@ App Android en Kotlin + Jetpack Compose + MVVM que consume [SWAPI](https://swapi
 
 **API usada:** `https://swapi.dev/api/`
 
+## Pantallas
+
+| Home | Personajes | Detalle | Películas |
+|---|---|---|---|
+| ![Home](screenshots/01_home.png) | ![Personajes](screenshots/02_personajes.png) | ![Detalle](screenshots/06_detalle_luke.png) | ![Películas](screenshots/09_peliculas.png) |
+
+| Cargar más | Buscar "sky" | Búsqueda vacía | Peso desconocido | Peso con miles |
+|---|---|---|---|---|
+| ![Cargar más](screenshots/03_cargar_mas.png) | ![sky](screenshots/04_buscar_sky.png) | ![xyz](screenshots/05_busqueda_vacia_xyz.png) | ![Tarkin](screenshots/07_detalle_tarkin.png) | ![Jabba](screenshots/08_detalle_jabba.png) |
+
+## Cómo ejecutar
+
+Abrir la carpeta en Android Studio y ejecutar el módulo `app` (minSdk 26). Desde la terminal:
+
+```
+./gradlew testDebugUnitTest assembleDebug
+```
+
+## Arquitectura
+
+UI (Compose + ViewModel + `StateFlow`) → `StarWarsRepository` → Retrofit y mappers. Las dependencias se crean en `AppContainer`. La investigación está en [INVESTIGACION.md](INVESTIGACION.md) y las pruebas en [ANALISIS.md](ANALISIS.md).
+
 ## Contrato de la API
 
 Datos observados contra la API en vivo el 3 de diciembre de 2026.
